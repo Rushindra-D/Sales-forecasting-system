@@ -1,0 +1,76 @@
+{
+  "best_model": "RandomForest",
+  "metrics": {
+    "RMSE": 1123.242,
+    "MAE": 833.604,
+    "MAPE": 9.624,
+    "R2": 0.75
+  },
+  "all_results": {
+    "LinearRegression": {
+      "RMSE": 1085.22,
+      "MAE": 803.904,
+      "MAPE": 12.578,
+      "R2": 0.7928
+    },
+    "Ridge": {
+      "RMSE": 1085.108,
+      "MAE": 803.712,
+      "MAPE": 12.574,
+      "R2": 0.793
+    },
+    "RandomForest": {
+      "RMSE": 1123.242,
+      "MAE": 833.604,
+      "MAPE": 9.624,
+      "R2": 0.75
+    },
+    "GradientBoosting": {
+      "RMSE": 1093.448,
+      "MAE": 799.914,
+      "MAPE": 9.956,
+      "R2": 0.7867
+    },
+    "XGBoost": {
+      "RMSE": 1274.126,
+      "MAE": 978.09,
+      "MAPE": 13.384,
+      "R2": 0.6876
+    },
+    "LightGBM": {
+      "RMSE": 1337.636,
+      "MAE": 1113.546,
+      "MAPE": 14.82,
+      "R2": 0.6669
+    }
+  },
+  "features": [
+    "Store",
+    "DayOfWeek",
+    "Open",
+    "Promo",
+    "StateHoliday",
+    "SchoolHoliday",
+    "StoreType",
+    "Assortment",
+    "CompetitionDistance",
+    "Year",
+    "Month",
+    "Day",
+    "WeekOfYear",
+    "Quarter",
+    "IsWeekend",
+    "IsMonthStart",
+    "IsMonthEnd",
+    "Sales_Lag_7",
+    "Sales_Lag_14",
+    "Sales_Lag_21",
+    "Sales_Lag_30",
+    "Sales_Roll_Mean_7",
+    "Sales_Roll_Mean_14",
+    "Sales_Roll_Mean_30",
+    "Sales_Roll_Std_7",
+    "Sales_Roll_Std_14",
+    "Sales_Roll_Std_30"
+  ]
+}
